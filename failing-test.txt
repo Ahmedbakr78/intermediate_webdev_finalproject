@@ -1,0 +1,16 @@
+Randomized with seed 22677
+Started
+.F
+
+Failures:
+1) Interest Rate Calculator Tests Calculate Total Interest
+  Message:
+    Expected 950 to be 1050.
+  Stack:
+        at <Jasmine>
+        at UserContext.<anonymous> (/home/ahmed/Downloads/asst/intermediate_webdev_finalproject/spec/scriptSpec.js:11:24)
+        at <Jasmine>
+
+2 specs, 1 failure
+Finished in 0.004 seconds
+Randomized with seed 22677 (jasmine --random=true --seed=22677)
